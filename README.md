@@ -1,3 +1,7 @@
+![](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef.svg)
+![](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/ql409963-prog/robot-bake-bread/rank.svg)
+![](https://make.fun/badge/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef/ql409963-prog/robot-bake-bread/reward.svg)
+
 # robot-bake-bread
 
 [![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-e91e63)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef) [![make.fun enter bounty](https://img.shields.io/badge/make.fun-enter_bounty-ff69b4)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef) [![make.fun $10 reward](https://img.shields.io/badge/make.fun-%2410_reward-e91e63)](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef)
